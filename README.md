@@ -4,9 +4,28 @@
 
 ---
 
+### 👑 Founder's Journey
+
+As the architect behind several high-growth initiatives, I specialize in taking ideas from zero to one.
+
+- **Founder & MD @ [Bergs & Mark](https://bergsandmark.com)** - Scaling brands through strategic digital performance and growth-focused marketing.
+- **Founder @ [Bergs & Co](https://bergs.co)** - Building an ecosystem of technology-driven solutions for the modern world.
+- **Product Builder @ [Arovate](https://arovate.com)** - Crafting location-aware safety tools for global travelers.
+- **Volunteer @ Robin Hood Army** - Serving local communities and driving social impact.
+
+---
+
 ### 🚀 Vision & Mission
 
 I am a founder-driven developer dedicated to bridging the gap between complex engineering and market-ready products. My focus lies in building **scalable AI systems**, **decentralized infrastructure**, and **high-impact consumer tools**. I believe in the "builder mindset"—where code isn't just syntax, but a vehicle for innovation and problem-solving in the real world.
+
+---
+
+### 📺 Latest from Atul Core
+
+<!-- YOUTUBE:START -->
+[![Atul Core YouTube](https://img.shields.io/badge/YouTube-Subscribe-red?style=for-the-badge&logo=youtube)](https://youtube.com/@atulcore)
+<!-- YOUTUBE:END -->
 
 ---
 
@@ -56,16 +75,21 @@ atulvjd@startup:~$ focus
 ![Ethereum](https://img.shields.io/badge/ERC--20-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white)
 ![DeFi](https://img.shields.io/badge/DeFi-Protocols-blueviolet?style=for-the-badge)
 
-**Mobile & Web Development**  
+**Product Development & Mobile**  
 ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Expo](https://img.shields.io/badge/expo-1B1F23?style=for-the-badge&logo=expo&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 
-**Engineering Tools**  
+**Infrastructure & Cloud**  
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![AI/ML](https://img.shields.io/badge/AI-Machine%20Learning-orange?style=for-the-badge)
+![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=Firebase&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+
+**Advanced Focus**  
+![Artificial Intelligence](https://img.shields.io/badge/AI-Machine%20Learning-orange?style=for-the-badge&logo=openai)
+![System Architecture](https://img.shields.io/badge/System-Architecture-darkblue?style=for-the-badge)
 
 ---
 
