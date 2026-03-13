@@ -9,7 +9,6 @@
 As the architect behind several high-growth initiatives, I specialize in taking ideas from zero to one.
 
 - **Founder & MD @ [Bergs & Mark](https://www.bergsandmark.in/)** - Scaling brands through strategic digital performance and growth-focused marketing.
-- **Founder @ [Bergs & Co](https://bergs.co)** - Building an ecosystem of technology-driven solutions for the modern world.
 - **Product Builder @ [Arovate](https://arovate01.vercel.app/)** - Crafting location-aware safety tools for global travelers.
 - **Volunteer @ Robin Hood Army** - Serving local communities and driving social impact.
 
@@ -37,7 +36,6 @@ Atul Sahu [Bengaluru, India]
 
 atulvjd@startup:~$ current-roles
 - Founder & MD @ Bergs & Mark (Growth & Strategy)
-- Founder @ Bergs & Co (Product Innovation Umbrella)
 - Product Builder @ Arovate (Safety Tech)
 
 atulvjd@startup:~$ building
@@ -46,7 +44,7 @@ atulvjd@startup:~$ building
 - Atul Core: Content for the next gen of builders
 
 atulvjd@startup:~$ focus
-[Artificial Intelligence, Blockchain Infra, Full-Stack Architecture]
+[Artificial Intelligence, Blockchain Infra, Full-Stack Architecture, Robotics]
 ```
 
 ---
@@ -141,7 +139,7 @@ atulvjd@startup:~$ focus
   <a href="https://youtube.com/@atulcore">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
-  <a href="mailto:contact@bergs.co">
+  <a href="mailto:contact@atul.sahu025@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
