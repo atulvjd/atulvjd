@@ -41,7 +41,7 @@ atulvjd@startup:~$ current-roles
 - Product Builder @ Arovate (Safety Tech)
 
 atulvjd@startup:~$ building
-- AddeFi: Risk-aware DeFi liquidity protocols
+- AddeFi: [Risk-aware DeFi liquidity protocols](https://github.com/atulvjd/addefifin)
 - Arovate: Location-based emergency assistance
 - Atul Core: Content for the next gen of builders
 
