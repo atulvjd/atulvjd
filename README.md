@@ -8,9 +8,9 @@
 
 As the architect behind several high-growth initiatives, I specialize in taking ideas from zero to one.
 
-- **Founder & MD @ [Bergs & Mark](https://bergsandmark.com)** - Scaling brands through strategic digital performance and growth-focused marketing.
+- **Founder & MD @ [Bergs & Mark](https://www.bergsandmark.in/)** - Scaling brands through strategic digital performance and growth-focused marketing.
 - **Founder @ [Bergs & Co](https://bergs.co)** - Building an ecosystem of technology-driven solutions for the modern world.
-- **Product Builder @ [Arovate](https://arovate.com)** - Crafting location-aware safety tools for global travelers.
+- **Product Builder @ [Arovate](https://arovate01.vercel.app/)** - Crafting location-aware safety tools for global travelers.
 - **Volunteer @ Robin Hood Army** - Serving local communities and driving social impact.
 
 ---
@@ -56,8 +56,8 @@ atulvjd@startup:~$ focus
 | Project | Description |
 | :--- | :--- |
 | **[AddeFi](https://github.com/atulvjd/AddeFi)** | A multi-asset risk-aware DeFi liquidity protocol built with Solidity. Dynamically adjusts swap pricing based on token risk scores. |
-| **[Arovate](https://arovate.com)** | A tourist safety platform providing real-time location-aware risk alerts and emergency situational awareness tools. |
-| **[Bergs & Co](https://bergs.co)** | An innovation-driven umbrella company building scalable technology products and modern digital infrastructure. |
+| **[Arovate](https://arovate01.vercel.app/)** | A tourist safety platform providing real-time location-aware risk alerts and emergency situational awareness tools. |
+| **[Bergs & Mark](https://www.bergsandmark.in/)** | A marketing and services company focused on measurable growth and structured strategy for modern brands. |
 | **[Atul Core](https://youtube.com/@atulcore)** | Technical storytelling and educational content focused on AI, startups, and full-stack development. |
 
 ---
