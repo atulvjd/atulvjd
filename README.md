@@ -55,7 +55,7 @@ atulvjd@startup:~$ focus
 
 | Project | Description |
 | :--- | :--- |
-| **[AddeFi](https://github.com/atulvjd/AddeFi)** | A multi-asset risk-aware DeFi liquidity protocol built with Solidity. Dynamically adjusts swap pricing based on token risk scores. |
+| **[AddeFi](https://github.com/atulvjd/addefifin)** | A multi-asset risk-aware DeFi liquidity protocol built with Solidity. Dynamically adjusts swap pricing based on token risk scores. |
 | **[Arovate](https://arovate01.vercel.app/)** | A tourist safety platform providing real-time location-aware risk alerts and emergency situational awareness tools. |
 | **[Bergs & Mark](https://www.bergsandmark.in/)** | A marketing and services company focused on measurable growth and structured strategy for modern brands. |
 | **[Atul Core](https://youtube.com/@atulcore)** | Technical storytelling and educational content focused on AI, startups, and full-stack development. |
