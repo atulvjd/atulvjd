@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="292" viewBox="0 0 960 292" role="img" aria-labelledby="title">
+  <title id="title">Atul Sahu, @atulvjd</title>
+  <style>
+    .signal {
+      stroke-dasharray: 13 87;
+      opacity: 0;
+    }
+    .topic + .topic { opacity: 0; }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .name { animation: appear 850ms ease-out both; }
+      .signal { animation: trace 6s linear infinite; }
+      .signal-inner { animation-delay: -3s; }
+      .node-glow {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: ripple 3s ease-out infinite;
+      }
+      .node-glow-right { animation-delay: -1.5s; }
+      .topic { animation: rotate-topic 12s linear infinite; }
+      .topic-products { animation-delay: -8s; }
+      .topic-web3 { animation-delay: -4s; }
+    }
+
+    @keyframes appear {
+      from { opacity: .35; transform: translateY(9px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes trace {
+      from { stroke-dashoffset: 0; opacity: .95; }
+      to { stroke-dashoffset: -100; opacity: .95; }
+    }
+    @keyframes ripple {
+      0% { opacity: .8; transform: scale(.65); }
+      65%, 100% { opacity: 0; transform: scale(2.4); }
+    }
+    @keyframes rotate-topic {
+      0%, 24% { opacity: 1; transform: translateY(0); }
+      29% { opacity: 0; transform: translateY(-6px); }
+      30%, 96% { opacity: 0; transform: translateY(6px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+  <defs>
+    <linearGradient id="surface" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0d2025"/>
+      <stop offset="1" stop-color="#101820"/>
+    </linearGradient>
+    <linearGradient id="wire" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#8ff5ce"/>
+      <stop offset="1" stop-color="#327667"/>
+    </linearGradient>
+    <radialGradient id="light">
+      <stop stop-color="#164a42"/>
+      <stop offset="1" stop-color="#164a42" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#a4e6db" stroke-opacity=".1"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect width="960" height="292" rx="22"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#surface)" d="M0 0h960v292H0z"/>
+    <ellipse cx="762" cy="146" rx="272" ry="202" fill="url(#light)"/>
+    <path fill="url(#grid)" d="M504 0h456v292H504z"/>
+    <path d="M0 225h960M504 0v292" stroke="#acd6ce" stroke-opacity=".16"/>
+    <circle cx="61" cy="257" r="4" fill="#8ff5ce"/>
+    <g fill="#a7e8d4" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="21" letter-spacing="1.5">
+      <text class="topic" x="80" y="264">AI SYSTEMS</text>
+      <text class="topic topic-products" x="80" y="264">DIGITAL PRODUCTS</text>
+      <text class="topic topic-web3" x="80" y="264">WEB3 INFRASTRUCTURE</text>
+    </g>
+    <g fill="none" stroke="url(#wire)" stroke-linejoin="round">
+      <path d="m731 37 127 73v73l-127 73-127-73v-73z" stroke-opacity=".42"/>
+      <path d="m731 58 106 61v55l-106 61-106-61v-55z" stroke-opacity=".68"/>
+      <path d="m731 81 81 47v37l-81 47-81-47v-37z" stroke-width="2"/>
+      <path d="m731 105 53 30v23l-53 30-53-30v-23z"/>
+      <path d="m650 128 81 47 81-47m-81 47v37m0-131v24m-127 5 46 27m208-27-46 27m-208 46 46-27m208 27-46-27" stroke-opacity=".64"/>
+      <path d="M731 37V20m0 236v17M604 110h-38l-18-18h-19m329 91h41l18 18h21" stroke-opacity=".68"/>
+      <path d="m731 105 53 30-53 30-53-30z" fill="#62d8ad" fill-opacity=".18"/>
+    </g>
+    <g fill="none" stroke="#a4ffdc" stroke-linecap="round" stroke-linejoin="round">
+      <path class="signal" pathLength="100" d="m731 37 127 73v73l-127 73-127-73v-73z" stroke-width="3"/>
+      <path class="signal signal-inner" pathLength="100" d="m731 81-81 47v37l81 47 81-47v-37z" stroke-width="2.5"/>
+      <circle class="node-glow" cx="731" cy="81" r="6" opacity="0"/>
+      <circle class="node-glow node-glow-right" cx="812" cy="128" r="6" opacity="0"/>
+    </g>
+    <g fill="#9af7d4">
+      <circle cx="731" cy="81" r="3.5"/>
+      <circle cx="812" cy="128" r="3.5"/>
+      <circle cx="650" cy="165" r="3.5"/>
+      <circle cx="731" cy="212" r="3.5"/>
+      <circle cx="529" cy="92" r="2.5"/>
+      <circle cx="938" cy="201" r="2.5"/>
+    </g>
+    <text x="54" y="86" fill="#9af7d4" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="24" letter-spacing="2">@atulvjd</text>
+    <text class="name" x="49" y="182" fill="#f0faf7" font-family="Arial, Helvetica, sans-serif" font-size="94" font-weight="700" letter-spacing="-5">Atul Sahu</text>
+  </g>
+  <rect x=".5" y=".5" width="959" height="291" rx="21.5" fill="none" stroke="#36514f"/>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="396" height="96" viewBox="0 0 396 96" role="img" aria-labelledby="title description">
+  <title id="title">Arovate</title>
+  <desc id="description">Location-aware traveler safety</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .pin { animation: drop 5.4s .65s ease-in-out infinite; }
+      .radar {
+        transform-box: fill-box;
+        transform-origin: center;
+        animation: ping 5.4s .65s ease-out infinite;
+      }
+    }
+    @keyframes drop {
+      0%, 45%, 100% { transform: translateY(0); }
+      22% { transform: translateY(-7px); }
+    }
+    @keyframes ping {
+      0%, 41% { opacity: 0; transform: scale(.55); }
+      45% { opacity: .75; }
+      78%, 100% { opacity: 0; transform: scale(1.65); }
+    }
+  </style>
+  <rect x=".5" y=".5" width="395" height="95" rx="15" fill="#141b25" stroke="#41505d"/>
+  <rect x="14" y="14" width="68" height="68" rx="12" fill="#9bd6ff" fill-opacity=".1"/>
+  <g transform="translate(14 6)" color="#9bd6ff" fill="none" stroke="#9bd6ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <ellipse class="radar" cx="34" cy="61" rx="16" ry="5" opacity="0"/>
+    <g class="pin">
+      <path d="M48 34c0 11-14 23-14 23S20 45 20 34a14 14 0 1 1 28 0Z"/>
+      <circle cx="34" cy="34" r="5"/>
+    </g>
+    <path d="M15 56c-4 2-5 4-5 6 0 4 11 7 24 7s24-3 24-7c0-2-2-4-5-6"/>
+  </g>
+  <text x="98" y="43" fill="#f0f6fc" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700">Arovate</text>
+  <text x="98" y="66" fill="#c1cbd7" font-family="Arial, Helvetica, sans-serif" font-size="15">Location-aware traveler safety</text>
+  <path d="M352 47h17m-7-7 7 7-7 7" fill="none" stroke="#9bd6ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

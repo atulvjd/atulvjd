@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="396" height="96" viewBox="0 0 396 96" role="img" aria-labelledby="title description">
+  <title id="title">Bergs &amp; Mark</title>
+  <desc id="description">Brand, software, and growth</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .top-layer { animation: lift 6s ease-in-out infinite; }
+      .middle-layer { animation: lift 6s ease-in-out infinite; animation-delay: .15s; }
+      .bottom-layer { animation: settle 6s ease-in-out infinite; }
+    }
+    @keyframes lift {
+      0%, 52%, 100% { transform: translateY(0); }
+      28% { transform: translateY(-6px); }
+    }
+    @keyframes settle {
+      0%, 52%, 100% { transform: translateY(0); }
+      28% { transform: translateY(4px); }
+    }
+  </style>
+  <rect x=".5" y=".5" width="395" height="95" rx="15" fill="#141b25" stroke="#41505d"/>
+  <rect x="14" y="14" width="68" height="68" rx="12" fill="#a2f1cb" fill-opacity=".1"/>
+  <g transform="translate(14 6)" color="#a2f1cb" fill="none" stroke="#a2f1cb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path class="top-layer" d="M12 34 34 21l22 13-22 13z"/>
+    <path class="middle-layer" d="M12 42l22 13 22-13"/>
+    <path class="bottom-layer" d="M12 50l22 13 22-13"/>
+  </g>
+  <text x="98" y="43" fill="#f0f6fc" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700">Bergs &amp; Mark</text>
+  <text x="98" y="66" fill="#c1cbd7" font-family="Arial, Helvetica, sans-serif" font-size="15">Brand, software, and growth</text>
+  <path d="M352 47h17m-7-7 7 7-7 7" fill="none" stroke="#a2f1cb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

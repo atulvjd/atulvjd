@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="396" height="96" viewBox="0 0 396 96" role="img" aria-labelledby="title description">
+  <title id="title">AddeFi</title>
+  <desc id="description">Risk-aware DeFi liquidity</desc>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .outbound { animation: transfer 4.8s 1.2s linear infinite; }
+      .inbound { animation: transfer 4.8s 1.2s linear infinite reverse; }
+    }
+    @keyframes transfer {
+      0%, 15% { opacity: 0; transform: translateX(0); }
+      20% { opacity: 1; }
+      65% { opacity: 1; }
+      74%, 100% { opacity: 0; transform: translateX(38px); }
+    }
+  </style>
+  <rect x=".5" y=".5" width="395" height="95" rx="15" fill="#141b25" stroke="#41505d"/>
+  <rect x="14" y="14" width="68" height="68" rx="12" fill="#c9b9ff" fill-opacity=".1"/>
+  <g transform="translate(14 6)" color="#c9b9ff" fill="none" stroke="#c9b9ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 31h39l-8-8m8 8-8 8M54 51H15l8-8m-8 8 8 8"/>
+    <circle cx="14" cy="31" r="3" fill="#141b25"/>
+    <circle cx="54" cy="51" r="3" fill="#141b25"/>
+    <circle class="outbound" cx="14" cy="31" r="3.3" fill="currentColor" stroke="none" opacity="0"/>
+    <circle class="inbound" cx="15" cy="51" r="3.3" fill="currentColor" stroke="none" opacity="0"/>
+  </g>
+  <text x="98" y="43" fill="#f0f6fc" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700">AddeFi</text>
+  <text x="98" y="66" fill="#c1cbd7" font-family="Arial, Helvetica, sans-serif" font-size="15">Risk-aware DeFi liquidity</text>
+  <path d="M352 47h17m-7-7 7 7-7 7" fill="none" stroke="#c9b9ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
