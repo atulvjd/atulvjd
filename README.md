@@ -1,8 +1,8 @@
 # ![Atul Sahu · @atulvjd](assets/profile/hero.svg)
 
-**Founder & Managing Director at Bergs & Mark · Bengaluru, India**
+**Founder & Managing Director at Bergs & Mark**
 
-I lead a studio that helps teams bring brands and digital products to market. I also build AI tools, mobile products, and smart contracts.
+Based in Bengaluru, I help teams bring brands and digital products to market. I also build AI tools, mobile products, and smart contracts.
 
 [LinkedIn](https://www.linkedin.com/in/atulwn/) · [Email](mailto:atul.sahu025@gmail.com) · [Instagram](https://www.instagram.com/atulwn/)
 

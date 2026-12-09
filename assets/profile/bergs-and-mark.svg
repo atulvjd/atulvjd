@@ -1,29 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="396" height="96" viewBox="0 0 396 96" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="396" height="164" viewBox="0 0 396 164" role="img" aria-labelledby="title description">
   <title id="title">Bergs &amp; Mark</title>
   <desc id="description">Brand, software, and growth</desc>
   <style>
     @media (prefers-reduced-motion: no-preference) {
-      .top-layer { animation: lift 6s ease-in-out infinite; }
-      .middle-layer { animation: lift 6s ease-in-out infinite; animation-delay: .15s; }
-      .bottom-layer { animation: settle 6s ease-in-out infinite; }
+      .tile-top { animation: assemble 5.5s ease-in-out infinite; }
+      .tile-middle { animation: assemble 5.5s .18s ease-in-out infinite; }
+      .light-line { animation: light-line 3.2s ease-in-out infinite; }
     }
-    @keyframes lift {
-      0%, 52%, 100% { transform: translateY(0); }
-      28% { transform: translateY(-6px); }
+    @keyframes assemble {
+      0%, 100% { transform: translateY(0); }
+      46% { transform: translateY(-13px); }
     }
-    @keyframes settle {
-      0%, 52%, 100% { transform: translateY(0); }
-      28% { transform: translateY(4px); }
+    @keyframes light-line {
+      0%, 100% { opacity: .25; }
+      50% { opacity: 1; }
     }
   </style>
-  <rect x=".5" y=".5" width="395" height="95" rx="15" fill="#141b25" stroke="#41505d"/>
-  <rect x="14" y="14" width="68" height="68" rx="12" fill="#a2f1cb" fill-opacity=".1"/>
-  <g transform="translate(14 6)" color="#a2f1cb" fill="none" stroke="#a2f1cb" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-    <path class="top-layer" d="M12 34 34 21l22 13-22 13z"/>
-    <path class="middle-layer" d="M12 42l22 13 22-13"/>
-    <path class="bottom-layer" d="M12 50l22 13 22-13"/>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#101823"/>
+      <stop offset="1" stop-color="#15162a"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#174c49"/>
+      <stop offset="1" stop-color="#174c49" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M16 0H0v16" fill="none" stroke="#79f5cb" stroke-opacity=".13"/>
+    </pattern>
+    <clipPath id="frame"><rect width="396" height="164" rx="15"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path d="M0 0h396v164H0z" fill="url(#background)"/>
+    <ellipse cx="325" cy="81" rx="139" ry="110" fill="url(#glow)"/>
+    <path d="M236 0h160v164H208z" fill="url(#grid)"/>
+    <path d="m286 112 55-28 55 28-55 28z" fill="#0e2229" stroke="#3b8477"/>
+    <path d="M286 112v10l55 28 55-28v-10m-55 28v10" fill="none" stroke="#438478"/>
+    <g class="tile-middle">
+      <path d="m277 90 62-31 62 31-62 31z" fill="#215754" stroke="#69e4be"/>
+      <path d="M277 90v9l62 31 62-31v-9m-62 31v9" fill="none" stroke="#59af9c"/>
+    </g>
+    <g class="tile-top">
+      <path d="m256 68 66-33 66 33-66 33z" fill="#429c89" stroke="#a9ffdf"/>
+      <path d="M256 68v9l66 33 66-33v-9m-66 33v9" fill="none" stroke="#9ffce0"/>
+      <path d="m284 66 38-19 38 19-38 19z" fill="none" stroke="#d7fff1" stroke-opacity=".65"/>
+      <path class="light-line" d="m284 66 38-19 38 19" fill="none" stroke="#d7fff1" stroke-width="2"/>
+    </g>
+    <path d="M23 24h36" stroke="#79f5cb" stroke-width="2" stroke-linecap="round"/>
+    <text x="22" y="59" fill="#f0f6fc" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700">Bergs &amp; Mark</text>
+    <text x="23" y="85" fill="#c6d0e2" font-family="Arial, Helvetica, sans-serif" font-size="16">Brand, software,<tspan x="23" dy="20">and growth</tspan></text>
+    <path d="M24 135h12m-5-5 5 5-5 5" fill="none" stroke="#79f5cb" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="46" y="140" fill="#79f5cb" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700">Visit studio</text>
   </g>
-  <text x="98" y="43" fill="#f0f6fc" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700">Bergs &amp; Mark</text>
-  <text x="98" y="66" fill="#c1cbd7" font-family="Arial, Helvetica, sans-serif" font-size="15">Brand, software, and growth</text>
-  <path d="M352 47h17m-7-7 7 7-7 7" fill="none" stroke="#a2f1cb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x=".5" y=".5" width="395" height="163" rx="14.5" fill="none" stroke="#79f5cb" stroke-opacity=".35"/>
 </svg>
